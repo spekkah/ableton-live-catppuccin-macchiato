@@ -1,0 +1,103 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1160" height="430" viewBox="0 0 1160 430" role="img" aria-labelledby="title desc">
+  <title id="title">Catppuccin Macchiato-inspired Ableton Live palette</title>
+  <desc id="desc">A five-row by fourteen-column palette with thirteen accent hues and five neutral shades, showing all seventy track color slots.</desc>
+  <rect width="1160" height="430" rx="22" fill="#24273a"/>
+  <text x="32" y="42" fill="#cad3f5" font-family="Inter, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="22" font-weight="700">Catppuccin Macchiato · Ableton Live</text>
+  <text x="32" y="66" fill="#939ab7" font-family="Inter, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="12">70 track color slots · 13 accent hues + 5 neutrals · generated from the script's mixing rules</text>
+  <g font-family="Inter, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="10" fill="#b8c0e0" text-anchor="middle">
+    <text x="192" y="101">Red</text>
+    <text x="258" y="101">Maroon</text>
+    <text x="324" y="101">Peach</text>
+    <text x="390" y="101">Yellow</text>
+    <text x="456" y="101">Y/G blend</text>
+    <text x="522" y="101">Green</text>
+    <text x="588" y="101">Teal</text>
+    <text x="654" y="101">Sky</text>
+    <text x="720" y="101">Sapphire</text>
+    <text x="786" y="101">Blue</text>
+    <text x="852" y="101">Lavender</text>
+    <text x="918" y="101">Mauve</text>
+    <text x="984" y="101">Pink</text>
+    <text x="1050" y="101">Neutral</text>
+  </g>
+  <g font-family="Inter, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" fill="#939ab7">
+    <text x="32" y="143" font-size="11">Tint</text><text x="32" y="157" font-size="9">+28% white</text>
+    <text x="32" y="197" font-size="11">Base</text><text x="32" y="211" font-size="9">original accent</text>
+    <text x="32" y="251" font-size="11">Shade 1</text><text x="32" y="265" font-size="9">+22% surface0</text>
+    <text x="32" y="305" font-size="11">Shade 2</text><text x="32" y="319" font-size="9">+42% surface0</text>
+    <text x="32" y="359" font-size="11">Deep</text><text x="32" y="373" font-size="9">+52% base</text>
+  </g>
+  <g font-family="SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="8.5" fill="#cad3f5" text-anchor="middle">
+    <rect x="166" y="116" width="52" height="32" rx="6" fill="#f2a9b3"/><text x="192" y="161">#f2a9b3</text>
+    <rect x="232" y="116" width="52" height="32" rx="6" fill="#f3b6bb"/><text x="258" y="161">#f3b6bb</text>
+    <rect x="298" y="116" width="52" height="32" rx="6" fill="#f8c1a3"/><text x="324" y="161">#f8c1a3</text>
+    <rect x="364" y="116" width="52" height="32" rx="6" fill="#f3e0ba"/><text x="390" y="161">#f3e0ba</text>
+    <rect x="430" y="116" width="52" height="32" rx="6" fill="#d9e2b6"/><text x="456" y="161">#d9e2b6</text>
+    <rect x="496" y="116" width="52" height="32" rx="6" fill="#bfe4b3"/><text x="522" y="161">#bfe4b3</text>
+    <rect x="562" y="116" width="52" height="32" rx="6" fill="#abe1d9"/><text x="588" y="161">#abe1d9</text>
+    <rect x="628" y="116" width="52" height="32" rx="6" fill="#b0e2eb"/><text x="654" y="161">#b0e2eb</text>
+    <rect x="694" y="116" width="52" height="32" rx="6" fill="#a1d5ec"/><text x="720" y="161">#a1d5ec</text>
+    <rect x="760" y="116" width="52" height="32" rx="6" fill="#abc4f7"/><text x="786" y="161">#abc4f7</text>
+    <rect x="826" y="116" width="52" height="32" rx="6" fill="#cbcffa"/><text x="852" y="161">#cbcffa</text>
+    <rect x="892" y="116" width="52" height="32" rx="6" fill="#d6bbf9"/><text x="918" y="161">#d6bbf9</text>
+    <rect x="958" y="116" width="52" height="32" rx="6" fill="#f8cfed"/><text x="984" y="161">#f8cfed</text>
+    <rect x="1024" y="116" width="52" height="32" rx="6" fill="#cad3f5"/><text x="1050" y="161">#cad3f5</text>
+    <rect x="166" y="170" width="52" height="32" rx="6" fill="#ed8796"/><text x="192" y="215">#ed8796</text>
+    <rect x="232" y="170" width="52" height="32" rx="6" fill="#ee99a0"/><text x="258" y="215">#ee99a0</text>
+    <rect x="298" y="170" width="52" height="32" rx="6" fill="#f5a97f"/><text x="324" y="215">#f5a97f</text>
+    <rect x="364" y="170" width="52" height="32" rx="6" fill="#eed49f"/><text x="390" y="215">#eed49f</text>
+    <rect x="430" y="170" width="52" height="32" rx="6" fill="#cad79a"/><text x="456" y="215">#cad79a</text>
+    <rect x="496" y="170" width="52" height="32" rx="6" fill="#a6da95"/><text x="522" y="215">#a6da95</text>
+    <rect x="562" y="170" width="52" height="32" rx="6" fill="#8bd5ca"/><text x="588" y="215">#8bd5ca</text>
+    <rect x="628" y="170" width="52" height="32" rx="6" fill="#91d7e3"/><text x="654" y="215">#91d7e3</text>
+    <rect x="694" y="170" width="52" height="32" rx="6" fill="#7dc4e4"/><text x="720" y="215">#7dc4e4</text>
+    <rect x="760" y="170" width="52" height="32" rx="6" fill="#8aadf4"/><text x="786" y="215">#8aadf4</text>
+    <rect x="826" y="170" width="52" height="32" rx="6" fill="#b7bdf8"/><text x="852" y="215">#b7bdf8</text>
+    <rect x="892" y="170" width="52" height="32" rx="6" fill="#c6a0f6"/><text x="918" y="215">#c6a0f6</text>
+    <rect x="958" y="170" width="52" height="32" rx="6" fill="#f5bde6"/><text x="984" y="215">#f5bde6</text>
+    <rect x="1024" y="170" width="52" height="32" rx="6" fill="#b8c0e0"/><text x="1050" y="215">#b8c0e0</text>
+    <rect x="166" y="224" width="52" height="32" rx="6" fill="#c57686"/><text x="192" y="269">#c57686</text>
+    <rect x="232" y="224" width="52" height="32" rx="6" fill="#c6848e"/><text x="258" y="269">#c6848e</text>
+    <rect x="298" y="224" width="52" height="32" rx="6" fill="#cb9174"/><text x="324" y="269">#cb9174</text>
+    <rect x="364" y="224" width="52" height="32" rx="6" fill="#c6b28d"/><text x="390" y="269">#c6b28d</text>
+    <rect x="430" y="224" width="52" height="32" rx="6" fill="#a9b48a"/><text x="456" y="269">#a9b48a</text>
+    <rect x="496" y="224" width="52" height="32" rx="6" fill="#8db786"/><text x="522" y="269">#8db786</text>
+    <rect x="562" y="224" width="52" height="32" rx="6" fill="#78b3af"/><text x="588" y="269">#78b3af</text>
+    <rect x="628" y="224" width="52" height="32" rx="6" fill="#7db4c2"/><text x="654" y="269">#7db4c2</text>
+    <rect x="694" y="224" width="52" height="32" rx="6" fill="#6da6c3"/><text x="720" y="269">#6da6c3</text>
+    <rect x="760" y="224" width="52" height="32" rx="6" fill="#7894d0"/><text x="786" y="269">#7894d0</text>
+    <rect x="826" y="224" width="52" height="32" rx="6" fill="#9ba0d3"/><text x="852" y="269">#9ba0d3</text>
+    <rect x="892" y="224" width="52" height="32" rx="6" fill="#a68ad1"/><text x="918" y="269">#a68ad1</text>
+    <rect x="958" y="224" width="52" height="32" rx="6" fill="#cba0c5"/><text x="984" y="269">#cba0c5</text>
+    <rect x="1024" y="224" width="52" height="32" rx="6" fill="#939ab7"/><text x="1050" y="269">#939ab7</text>
+    <rect x="166" y="278" width="52" height="32" rx="6" fill="#a06778"/><text x="192" y="323">#a06778</text>
+    <rect x="232" y="278" width="52" height="32" rx="6" fill="#a1717e"/><text x="258" y="323">#a1717e</text>
+    <rect x="298" y="278" width="52" height="32" rx="6" fill="#a57a6b"/><text x="324" y="323">#a57a6b</text>
+    <rect x="364" y="278" width="52" height="32" rx="6" fill="#a1937d"/><text x="390" y="323">#a1937d</text>
+    <rect x="430" y="278" width="52" height="32" rx="6" fill="#8c957a"/><text x="456" y="323">#8c957a</text>
+    <rect x="496" y="278" width="52" height="32" rx="6" fill="#779778"/><text x="522" y="323">#779778</text>
+    <rect x="562" y="278" width="52" height="32" rx="6" fill="#679496"/><text x="588" y="323">#679496</text>
+    <rect x="628" y="278" width="52" height="32" rx="6" fill="#6b95a5"/><text x="654" y="323">#6b95a5</text>
+    <rect x="694" y="278" width="52" height="32" rx="6" fill="#5f8aa5"/><text x="720" y="323">#5f8aa5</text>
+    <rect x="760" y="278" width="52" height="32" rx="6" fill="#677daf"/><text x="786" y="323">#677daf</text>
+    <rect x="826" y="278" width="52" height="32" rx="6" fill="#8186b1"/><text x="852" y="323">#8186b1</text>
+    <rect x="892" y="278" width="52" height="32" rx="6" fill="#8a75b0"/><text x="918" y="323">#8a75b0</text>
+    <rect x="958" y="278" width="52" height="32" rx="6" fill="#a586a7"/><text x="984" y="323">#a586a7</text>
+    <rect x="1024" y="278" width="52" height="32" rx="6" fill="#6e738d"/><text x="1050" y="323">#6e738d</text>
+    <rect x="166" y="332" width="52" height="32" rx="6" fill="#845566"/><text x="192" y="377">#845566</text>
+    <rect x="232" y="332" width="52" height="32" rx="6" fill="#855e6b"/><text x="258" y="377">#855e6b</text>
+    <rect x="298" y="332" width="52" height="32" rx="6" fill="#88655b"/><text x="324" y="377">#88655b</text>
+    <rect x="364" y="332" width="52" height="32" rx="6" fill="#857a6a"/><text x="390" y="377">#857a6a</text>
+    <rect x="430" y="332" width="52" height="32" rx="6" fill="#747b68"/><text x="456" y="377">#747b68</text>
+    <rect x="496" y="332" width="52" height="32" rx="6" fill="#627d66"/><text x="522" y="377">#627d66</text>
+    <rect x="562" y="332" width="52" height="32" rx="6" fill="#557b7f"/><text x="588" y="377">#557b7f</text>
+    <rect x="628" y="332" width="52" height="32" rx="6" fill="#587b8b"/><text x="654" y="377">#587b8b</text>
+    <rect x="694" y="332" width="52" height="32" rx="6" fill="#4f728c"/><text x="720" y="377">#4f728c</text>
+    <rect x="760" y="332" width="52" height="32" rx="6" fill="#556793"/><text x="786" y="377">#556793</text>
+    <rect x="826" y="332" width="52" height="32" rx="6" fill="#6b6f95"/><text x="852" y="377">#6b6f95</text>
+    <rect x="892" y="332" width="52" height="32" rx="6" fill="#726194"/><text x="918" y="377">#726194</text>
+    <rect x="958" y="332" width="52" height="32" rx="6" fill="#886f8d"/><text x="984" y="377">#886f8d</text>
+    <rect x="1024" y="332" width="52" height="32" rx="6" fill="#494d64"/><text x="1050" y="377">#494d64</text>
+  </g>
+  <text x="32" y="414" fill="#6e738d" font-family="Inter, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="10">Palette preview · HEX values are the colors written into the Live executable</text>
+</svg>
