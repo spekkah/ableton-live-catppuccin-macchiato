@@ -6,6 +6,14 @@ A macOS patch that replaces Ableton Live 12's built-in track color slots with a 
 
 > Unofficial community modification. Not affiliated with, endorsed by, or supported by Ableton or the Catppuccin project.
 
+## Companion Project
+
+For automatic track coloring based on track names,
+see [Ableton AutoColor](https://github.com/spekkah/ableton-live-autocolor).
+
+This project modifies Ableton Live's built-in color palette,
+which is used by the AutoColor script.
+
 ## What it changes
 
 The patch updates all **70 color slots** used by the Live color picker, arranged as 5 rows of 14 colors:
