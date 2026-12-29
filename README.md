@@ -18,11 +18,19 @@ The palette preview above matches the exact color values and mixing ratios writt
 
 ## Requirements
 
-- macOS (tested on **macOS `<macOS x.x>`**).
-- Ableton Live 12 Suite (tested on **Live `<12.x.x>`**) installed at `/Applications/Ableton Live 12 Suite.app`, or an updated `LIVE_APP` path in `patch.sh`.
-- An Ableton executable containing an **ARM64** slice. The patch modifies ARM64 only; it does not patch the Intel `x86_64` slice. On Apple Silicon, run Live natively rather than through Rosetta.
+- macOS (tested on **macOS 27.3.1**).
+- Ableton Live 12 Suite (tested on **Live 12.2.1**) installed at `/Applications/Ableton Live 12 Suite.app`, or an updated `LIVE_APP` path in `patch.sh`.
+- An Apple Silicon Mac running Ableton Live natively (ARM64).
+  The patch modifies only the ARM64 slice and does not modify
+  the Intel `x86_64` slice. Running Live through Rosetta is not supported.
 - Python 3 and the macOS command-line tools `codesign` and `xattr`.
 - An administrator account. The script uses `sudo` when replacing and signing the application executable.
+
+**Note:** Patching modifies the Ableton Live executable and
+re-signs the application with an ad-hoc signature. This may
+affect macOS security verification. Reinstalling or updating
+Ableton Live will restore the original executable, requiring
+the patch to be applied again.
 
 ## Installation
 
@@ -36,6 +44,10 @@ The palette preview above matches the exact color values and mixing ratios writt
    chmod +x patch.sh
    ./patch.sh
    ```
+
+The script also creates a backup of the original Live executable
+at `~/Desktop/Ableton-Live-Backup/Live.orig`.
+This does not replace a full application backup.
 
 ## License
 
